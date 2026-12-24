@@ -13,7 +13,8 @@ GeoWorks 1.28), entstanden aus
 |---|---|
 | ![64K](docs/spiel-64k.png) | ![VGA](docs/neues-spiel.png) |
 
-Bedienung und Installation: [liesmich.txt](liesmich.txt).
+Fertiges Programm: unter *Releases* oder `WUERFEL.GEO` hier im Repo. Bedienung und
+Installation: [liesmich.txt](liesmich.txt). Änderungen: [CHANGELOG.md](CHANGELOG.md).
 
 ## Anders als unter FreeGEOS
 
@@ -52,6 +53,7 @@ aus `~/pcgeos-1-sdk-v2` wird von selbst gefunden.
 sh build.sh            # WUERFEL.GEO
 sh build.sh alles      # dazu Becher und Krone neu (numpy, pillow)
 sh tests/test.sh       # Emulator-Test (unicorn, pillow), dauert lange
+sh tools/make_release.sh 1.0   # ZIP für ein Release nach out/
 ```
 
 ## Stand
