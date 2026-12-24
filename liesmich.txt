@@ -1,0 +1,26 @@
+Wuerfelglueck fuer GeoWorks 1 - Version 1.0
+===========================================
+
+Fuenf Wuerfel, drei Wuerfe je Runde, ein Spielblock: fuer einen bis vier
+Spieler, auch gegen den Computer.
+
+Installation
+  GeoWorks beenden, WUERFEL.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Wuerfelglueck" doppelklicken.
+
+Bedienung
+  Knopf, Becher, Leertaste   wuerfeln
+  Klick auf Wuerfel, 1 bis 5 festhalten / freigeben
+  Klick in den Block         Punkte eintragen
+  Pfeil auf/ab, Eingabe      Feld auswaehlen und eintragen
+  N                          neues Spiel: Namen, Mensch/Computer, Regeln
+  B                          Bestenliste
+  F                          andere Wuerfelfarbe
+  T                          Toene ein / aus
+  V                          volle Fenstergroesse
+  F3                         Verlassen
+
+Ein angefangenes Spiel geht beim naechsten Start weiter.
+Spielstand, Bestenliste, Optionen: GEOWORKS\STATE\WUERFEL.SAV
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.

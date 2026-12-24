@@ -1,0 +1,54 @@
+# Wuerfelglueck Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung einer
+# Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Jeder Spieler füllt seine Spalte im Spielblock. In jeder Runde darfst du
+T bis zu dreimal würfeln und trägst dann genau ein Feld ein. Wer am Ende die
+T meisten Punkte hat, gewinnt.
+
+H EIN ZUG
+B Klick auf Würfeln, auf den Becher oder drück die Leertaste.
+B Klick auf die Würfel, die liegen bleiben sollen (oder Tasten 1 bis 5): Sie
+C wandern in die Mulde. Noch ein Klick holt sie zurück.
+B Würfle mit den übrigen weiter, höchstens dreimal je Runde.
+B Der Block zeigt in Blau, was der Wurf in jedem freien Feld bringt. Klick
+C auf ein Feld, um es einzutragen, oder wähle es mit Pfeil auf und ab und
+C drück Eingabe. Passt nichts, streichst du ein Feld mit 0.
+
+H DIE FELDER
+B Einser bis Sechser: Es zählen nur diese Augen. Ab 63 Punkten in diesem Teil
+C gibt es 35 Punkte Bonus.
+B Dreierpasch, Viererpasch: drei oder vier gleiche; alle Augen zählen.
+B Full House: drei gleiche und zwei gleiche, 25 Punkte.
+B Kleine Straße: vier Augenzahlen in Folge, 30 Punkte.
+B Große Straße: fünf in Folge, 40 Punkte.
+B Fünferpasch: fünf gleiche, 50 Punkte.
+B Chance: alle Augen, immer möglich.
+
+H NORDISCHE REGELN MIT 15 FELDERN
+T Hier gibt es dazu Ein Paar und Zwei Paare. Dreier- und Viererpasch zählen
+T nur die gleichen Würfel, das Full House alle Augen. Die Kleine Straße ist 1
+T bis 5 (15 Punkte), die Große 2 bis 6 (20 Punkte). Der Bonus ist 50.
+
+H MITSPIELER UND REGELN
+T Spiel, Neues Spiel oder die Taste N öffnet eine Tafel für bis zu vier
+T Spieler. Namen eintippen (der alte verschwindet dabei); Pfeil auf und ab oder Tab wechselt die Zeile. Der
+T Knopf daneben (oder Pfeil links und rechts) wechselt zwischen Mensch,
+T Computer und niemand. Eingabe beginnt das Spiel, Esc bricht ab.
+
+H TASTEN
+B Leertaste: würfeln. 1 bis 5: Würfel festhalten oder freigeben.
+B N: neues Spiel. B: Bestenliste. T: Töne ein oder aus.
+B F: andere Würfelfarbe. V: volle Fenstergröße.
+
+H MENÜ OPTIONEN
+B Töne, mögliche Punkte im Block und die kurze Animation ein- und ausschalten.
+B Farbe der Würfel wechseln: Weiß, Rot, Blau, Gelb, Schwarz.
+B Bestenliste löschen: zur Sicherheit zweimal nacheinander wählen.
+
+H SPIELSTAND
+T Ein angefangenes Spiel geht beim nächsten Start weiter. Spielstand,
+T Bestenliste und Optionen stehen in GEOWORKS\STATE\WUERFEL.SAV.
