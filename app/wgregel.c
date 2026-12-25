@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wgregel.c  -  Spielregeln, Zufall und Computergegner
  *
  *  Hier steht, was welcher Wurf in welchem Feld zaehlt, und wie der

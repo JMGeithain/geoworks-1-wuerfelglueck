@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wgmal.c  -  Bilder im Speicher zusammensetzen
  *
  *  Ein Stueck Tisch entsteht in einem eigenen Speicherblock, ein Byte

@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wuerfel.c  -  Hauptdatei: Zustand, Eingaben, Spielstand
  *
  *  Das klassische Spiel mit fuenf Wuerfeln, drei Wuerfen und einem
@@ -319,7 +319,7 @@ static byte    sNext;                       /* NEXT_... */
 static word    sRules;                      /* Regeln des gezeigten Blocks */
 static word    sPoss[NUM_CATS];             /* moegliche Punkte, NO_POINTS */
 static word    sHover = 0xffff;             /* hervorgehobene Zeile */
-static word    sFlash, sFlashCat;           /* eben eingetragenes Feld blinkt */
+static word    sFlash, sFlashCat;           /* eben eingetragenes Feld leuchtet */
 static Boolean sNewBest;
 static word    sPlan, sField;               /* was der Computer vorhat */
 #define NO_PLAN     0xffff

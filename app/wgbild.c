@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wgbild.c  -  der Tisch und was darauf liegt
  *
  *  Je Bild werden zuerst alle geaenderten Rechtecke gesammelt (Dirty);

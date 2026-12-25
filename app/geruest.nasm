@@ -379,7 +379,7 @@ segment _DATA
 %endmacro
 info_tab:
  INFO 12,6,'W',0x9F,'rfelgl',0x9F,'ck'
- INFO 12,24,'Version 1.0'
+ INFO 12,24,'Version 1.1'
  db 1
  dw 46
  INFO 10,126,'F',0x9F,'nf W',0x9F,'rfel, drei W',0x9F,'rfe, ein Block:'
@@ -389,7 +389,7 @@ info_tab:
  INFO 12,190,'2026 ',0xA9,' by M',0x9A,'llerjaner'
  INFO 12,208,'Johannes M',0x9A,'ller, Syhra'
  INFO 10,228,'Apache-Lizenz 2.0'
- INFO 10,242,'Build: 20261224-WUGL1'
+ INFO 10,242,'Build: 20261225-WUGL2'
  db 0
 segment _TEXT
 

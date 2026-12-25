@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wglogik.c  -  Spielablauf und Bewegung
  *
  *  Step() rechnet 1/30 Sekunde weiter. Nichts hier zeichnet: Bewegte
@@ -873,8 +873,8 @@ Step(void)
     for (i = 0; i < NUM_DICE; i++) StepDie(&die[i]);
     StepConfetti();
     if (sFlash) {
-        sFlash--;
-        if (sFlash % 4 == 3 || !sFlash) sRowDirty |= 1L << RowOf(sFlashCat);
+        /* das eingetragene Feld leuchtet, bis die Zeit um ist */
+        if (!--sFlash) sRowDirty |= 1L << RowOf(sFlashCat);
     }
     if (sMode != M_GAME) return;
     moving = DiceMoving();

@@ -1,4 +1,4 @@
-Wuerfelglueck fuer GeoWorks 1 - Version 1.0
+Wuerfelglueck fuer GeoWorks 1 - Version 1.1
 ===========================================
 
 Fuenf Wuerfel, drei Wuerfe je Runde, ein Spielblock: fuer einen bis vier

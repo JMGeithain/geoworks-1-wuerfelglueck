@@ -1,4 +1,4 @@
-# Würfelglück für GeoWorks 1 – Version 1.0
+# Würfelglück für GeoWorks 1 – Version 1.1
 
 Das klassische Würfelspiel mit fünf Würfeln, drei Würfen und einem Spielblock,
 für einen bis vier Spieler. Jeder Platz lässt sich auch mit dem Computer
@@ -53,7 +53,7 @@ aus `~/pcgeos-1-sdk-v2` wird von selbst gefunden.
 sh build.sh            # WUERFEL.GEO
 sh build.sh alles      # dazu Becher und Krone neu (numpy, pillow)
 sh tests/test.sh       # Emulator-Test (unicorn, pillow), dauert lange
-sh tools/make_release.sh 1.0   # ZIP für ein Release nach out/
+sh tools/make_release.sh 1.1   # ZIP für ein Release nach out/
 ```
 
 ## Stand

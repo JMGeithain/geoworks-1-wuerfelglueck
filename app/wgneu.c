@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wgneu.c  -  die Tafel "Neues Spiel"
  *
  *  Vier Zeilen, je ein Name zum Eintippen und ein Knopf, der zwischen

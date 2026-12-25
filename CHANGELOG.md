@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.1 – 25. Dezember 2026
+
+Build `20261225-WUGL2`.
+
+- Ein eben eingetragenes Feld im Spielblock leuchtet kurz ruhig rot, statt zu
+  blinken.
+
 ## 1.0 – 24. Dezember 2026
 
 Erste Fassung für GeoWorks 1.*, Build `20261224-WUGL1`.

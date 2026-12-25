@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuerfelglueck 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuerfelglueck 1.1 fuer GeoWorks 1.*
  *  DATEI:     wgblock.c  -  Leiste, Knopf, Spielblock und Tafel
  *
  *  Alles mit Schrift zeichnet GEOS direkt. Die Leiste oben sagt, wer dran
@@ -320,7 +320,7 @@ CellLook(word p, word what)
     if (what == R_HEAD) return mine;
     if (what == R_BONUS) return Upper(pl);
     if (what == R_TOTAL) return Total(pl);
-    if (sFlash && p == sGame.cur && what == sFlashCat) return 0x100 + ((sFlash / 4) & 1);
+    if (sFlash && p == sGame.cur && what == sFlashCat) return 0x100 + pl->score[what];
     if (pl->score[what] == SC_OPEN && mine && sPoss[what] != NO_POINTS && (sOpts & OPT_HINTS)) {
         return (RowOf(what) == sHover ? 0x300 : 0x200) + sPoss[what];
     }
@@ -368,7 +368,7 @@ PaintCell(word p, word what, sword t, sword ty)
         return;
     }
     if (sFlash && p == sGame.cur && what == sFlashCat) {    /* eben eingetragen */
-        Fill((sFlash / 4) & 1 ? CL_ACCENT : CL_TITLE, l, t, r - 1, t + rowH - 1);
+        Fill(CL_ACCENT, l, t, r - 1, t + rowH - 1);
         TextColor(CL_WHITE);
         Font(12);
         TNum(pl->score[what]);
